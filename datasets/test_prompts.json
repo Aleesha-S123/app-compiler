@@ -1,0 +1,42 @@
+[
+  {
+    "type": "normal",
+    "prompt": "Build a CRM with login, contacts, dashboard and admin analytics"
+  },
+  {
+    "type": "normal",
+    "prompt": "Build a project management app with tasks, users and status tracking"
+  },
+  {
+    "type": "normal",
+    "prompt": "Create a customer support app with tickets and admin dashboard"
+  },
+  {
+    "type": "normal",
+    "prompt": "Build a simple inventory management app"
+  },
+  {
+    "type": "normal",
+    "prompt": "Create a sales dashboard with contacts and analytics"
+  },
+  {
+    "type": "edge",
+    "prompt": "Build something useful"
+  },
+  {
+    "type": "edge",
+    "prompt": "Create app with admin access but no login"
+  },
+  {
+    "type": "edge",
+    "prompt": "Build CRM with payments but no users"
+  },
+  {
+    "type": "edge",
+    "prompt": "Make an app"
+  },
+  {
+    "type": "edge",
+    "prompt": "Create analytics dashboard without data"
+  }
+]

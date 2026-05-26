@@ -1,0 +1,88 @@
+{
+    "total_tests": 10,
+    "success_rate": 0.2,
+    "total_repairs": 0,
+    "average_latency_seconds": 0.535,
+    "results": [
+        {
+            "type": "normal",
+            "prompt": "Build a CRM with login, contacts, dashboard and admin analytics",
+            "status": "success",
+            "repair_count": 0,
+            "validation_error_count": 0,
+            "latency_seconds": 1.377
+        },
+        {
+            "type": "normal",
+            "prompt": "Build a project management app with tasks, users and status tracking",
+            "status": "failed",
+            "repair_count": 0,
+            "validation_error_count": 3,
+            "latency_seconds": 0.373
+        },
+        {
+            "type": "normal",
+            "prompt": "Create a customer support app with tickets and admin dashboard",
+            "status": "failed",
+            "repair_count": 0,
+            "validation_error_count": 3,
+            "latency_seconds": 0.622
+        },
+        {
+            "type": "normal",
+            "prompt": "Build a simple inventory management app",
+            "status": "failed",
+            "repair_count": 0,
+            "validation_error_count": 4,
+            "latency_seconds": 0.375
+        },
+        {
+            "type": "normal",
+            "prompt": "Create a sales dashboard with contacts and analytics",
+            "status": "failed",
+            "repair_count": 0,
+            "validation_error_count": 4,
+            "latency_seconds": 0.294
+        },
+        {
+            "type": "edge",
+            "prompt": "Build something useful",
+            "status": "failed",
+            "repair_count": 0,
+            "validation_error_count": 2,
+            "latency_seconds": 0.634
+        },
+        {
+            "type": "edge",
+            "prompt": "Create app with admin access but no login",
+            "status": "success",
+            "repair_count": 0,
+            "validation_error_count": 0,
+            "latency_seconds": 0.555
+        },
+        {
+            "type": "edge",
+            "prompt": "Build CRM with payments but no users",
+            "status": "failed",
+            "repair_count": 0,
+            "validation_error_count": 3,
+            "latency_seconds": 0.392
+        },
+        {
+            "type": "edge",
+            "prompt": "Make an app",
+            "status": "failed",
+            "repair_count": 0,
+            "validation_error_count": 3,
+            "latency_seconds": 0.423
+        },
+        {
+            "type": "edge",
+            "prompt": "Create analytics dashboard without data",
+            "status": "failed",
+            "repair_count": 0,
+            "validation_error_count": 3,
+            "latency_seconds": 0.308
+        }
+    ]
+}
